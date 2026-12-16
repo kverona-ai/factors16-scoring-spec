@@ -5,11 +5,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/kverona-ai/factors16-scoring-spec/actions/workflows/ci.yml">
-    <img src="https://github.com/kverona-ai/factors16-scoring-spec/actions/workflows/ci.yml/badge.svg" alt="Cross-Language Psychometric Parity CI" />
-  </a>
   <a href="./spec/factors16-scoring-spec.v19.json">
-    <img src="https://img.shields.io/badge/spec-v19.0.0-1F4A3C?style=flat-square" alt="Spec v19.0.0" />
+    <img src="https://img.shields.io/badge/psychometrics-16%20factors%20%2B%205%20globals-1F4A3C?style=flat-square" alt="16 Factors + 5 Globals" />
+  </a>
+  <a href="https://github.com/kverona-ai/factors16-scoring-spec/releases/tag/v19.0.0">
+    <img src="https://img.shields.io/badge/spec-v19.0.0-231E18?style=flat-square" alt="Spec v19.0.0" />
   </a>
   <a href="./LICENSE">
     <img src="https://img.shields.io/badge/license-MIT-B85D3B?style=flat-square" alt="MIT License" />
@@ -36,7 +36,34 @@
 ---
 
 > **Psychometric software shouldn't be a proprietary black box.**
-> `factors16-scoring-spec` is the open, MIT-licensed mathematical specification, canonical 163-item Goldberg IPIP-16PF registry, and zero-dependency **TypeScript/ESM + Python** reference SDK powering [factors16.com](https://factors16.com) — verified to **64-bit IEEE-754 bit-exact parity** in CI on every commit.
+> `factors16-scoring-spec` is the open, MIT-licensed mathematical specification, canonical 163-item Goldberg IPIP-16PF registry, and zero-dependency **TypeScript/ESM + Python** reference SDK powering [factors16.com](https://factors16.com) — guaranteed to **64-bit IEEE-754 bit-exact parity** across V8 and CPython.
+
+<br/>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center" valign="top">
+  <h3>163 + 48</h3>
+  <strong>Dual-Mode Instruments</strong><br/>
+  <sub>Public-domain Goldberg IPIP-16PF &amp; 5-min Short-Form with distinct Duo prefixes</sub>
+</td>
+<td width="25%" align="center" valign="top">
+  <h3>6 Scales + Kelley</h3>
+  <strong>Psychometric Converter</strong><br/>
+  <sub>Z, Sten, T, 100/15, Stanine, 10/3, NCE + side-by-side SEM vs. SEE intervals</sub>
+</td>
+<td width="25%" align="center" valign="top">
+  <h3>0 Deps · 0 Telemetry</h3>
+  <strong>Browser-Local Core</strong><br/>
+  <sub>Zero external packages, zero raw answer uploads, pure deterministic math</sub>
+</td>
+<td width="25%" align="center" valign="top">
+  <h3>64-Bit Exact</h3>
+  <strong>TS ⇄ Python Parity</strong><br/>
+  <sub>Identical strict input guards &amp; IEEE-754 double precision across runtimes</sub>
+</td>
+</tr>
+</table>
 
 <br/>
 
@@ -300,7 +327,6 @@ factors16-scoring-spec/
 ├── embed/
 │   └── converter-embed.html                # Ready-to-host iframe demo for educators & docs
 ├── assets/                                 # Bespoke archival-linen SVG instrument plates
-├── .github/workflows/ci.yml                # Node 22 + Python 3.12 + IEEE-754 diff -u CI
 ├── CITATION.cff                            # GitHub native "Cite this repository" metadata
 ├── CONTRIBUTING.md                         # Scientific integrity & parity rules
 ├── SECURITY.md                             # Security & 7-day formula correction SLA

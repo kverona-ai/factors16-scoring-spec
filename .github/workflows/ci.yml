@@ -1,4 +1,4 @@
-name: Cross-Language Psychometric Parity CI
+name: Cross-Language Psychometric Parity
 
 on:
   push:
@@ -6,10 +6,15 @@ on:
   pull_request:
     branches: [main]
 
+permissions:
+  contents: read
+
 jobs:
   typescript-parity:
     name: TypeScript / Node.js Parity & SHA-256
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -23,6 +28,8 @@ jobs:
   python-parity:
     name: Python 3.12 Parity & Bit-Exact Cross-Check
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -35,6 +42,8 @@ jobs:
     name: TS vs. Python IEEE-754 Bit-Exact Output Check
     needs: [typescript-parity, python-parity]
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
