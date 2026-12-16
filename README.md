@@ -8,8 +8,11 @@
   <a href="./spec/factors16-scoring-spec.v19.json">
     <img src="https://img.shields.io/badge/psychometrics-16%20factors%20%2B%205%20globals-1F4A3C?style=flat-square" alt="16 Factors + 5 Globals" />
   </a>
-  <a href="https://github.com/kverona-ai/factors16-scoring-spec/releases/tag/v19.0.0">
-    <img src="https://img.shields.io/badge/spec-v19.0.0-231E18?style=flat-square" alt="Spec v19.0.0" />
+  <a href="https://doi.org/10.5281/zenodo.25292760">
+    <img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25292760-1F4A3C?style=flat-square" alt="Zenodo DOI 10.5281/zenodo.25292760" />
+  </a>
+  <a href="https://github.com/kverona-ai/factors16-scoring-spec/releases/tag/v19.0.1">
+    <img src="https://img.shields.io/badge/spec-v19.0.1-231E18?style=flat-square" alt="Spec v19.0.1" />
   </a>
   <a href="./LICENSE">
     <img src="https://img.shields.io/badge/license-MIT-B85D3B?style=flat-square" alt="MIT License" />
@@ -343,19 +346,21 @@ GitHub renders a native **"Cite this repository"** button from [`CITATION.cff`](
 <summary><strong>APA 7th & BibTeX (Version-Pinned v19 Snapshot)</strong></summary>
 
 **APA 7th:**
-> Nuvix Labs Limited. (2026, December 16). *Factors16 Open Psychometric Scoring Specification & Cross-Language Parity SDK* (Version 19.0.0; 163-item IPIP-16PF SHA-256: `b3bb55b23f1735715a1098682a1554de4d4e67d0027b211e16994aa1a768b565`). GitHub / Factors16. https://github.com/kverona-ai/factors16-scoring-spec · https://factors16.com/16pf-questionnaire
+> Nuvix Labs Limited. (2026, December 16). *Factors16 Open Psychometric Scoring Specification & Cross-Language Parity SDK* (Version 19.0.1; 163-item IPIP-16PF SHA-256: `b3bb55b23f1735715a1098682a1554de4d4e67d0027b211e16994aa1a768b565`). Zenodo. https://doi.org/10.5281/zenodo.25292760
 
 **BibTeX:**
 ```bibtex
 @software{nuvix2026factors16spec,
   author       = {{Nuvix Labs Limited}},
   title        = {{Factors16 Open Psychometric Scoring Specification \& Cross-Language Parity SDK}},
-  version      = {19.0.0},
+  version      = {19.0.1},
   year         = {2026},
   month        = dec,
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25292760},
   license      = {MIT},
-  url          = {https://github.com/kverona-ai/factors16-scoring-spec},
-  note         = {Canonical web documentation at https://factors16.com/16pf-questionnaire; 163-item SHA-256 b3bb55b23f1735715a1098682a1554de4d4e67d0027b211e16994aa1a768b565}
+  url          = {https://doi.org/10.5281/zenodo.25292760},
+  note         = {GitHub repository https://github.com/kverona-ai/factors16-scoring-spec; canonical web manual https://factors16.com/16pf-questionnaire; 163-item SHA-256 b3bb55b23f1735715a1098682a1554de4d4e67d0027b211e16994aa1a768b565}
 }
 ```
 
