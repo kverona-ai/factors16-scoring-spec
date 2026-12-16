@@ -1,0 +1,47 @@
+{
+  "name": "@kverona-ai/factors16-scorer",
+  "version": "19.0.0",
+  "description": "Zero-dependency MIT 16-factor (IPIP-16PF) psychometric scoring engine, Duo profile codec, 6-scale normal converter, and Observed CTT SEM vs. Kelley True-Score Regression toolkit for factors16.com.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs"
+    }
+  },
+  "files": [
+    "src/index.mjs",
+    "src/index.d.ts"
+  ],
+  "scripts": {
+    "test": "node --test test/parity.test.mjs",
+    "snapshot": "node test/emit-snapshot.mjs"
+  },
+  "keywords": [
+    "psychometrics",
+    "16pf",
+    "ipip-16pf",
+    "sten-score",
+    "classical-test-theory",
+    "kelley-regression",
+    "sem",
+    "personality-test",
+    "factors16"
+  ],
+  "author": "Nuvix Labs Limited <support@factors16.com>",
+  "license": "MIT",
+  "homepage": "https://factors16.com/16pf-questionnaire",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kverona-ai/factors16-scoring-spec.git",
+    "directory": "sdk/ts"
+  },
+  "bugs": {
+    "url": "https://github.com/kverona-ai/factors16-scoring-spec/issues"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

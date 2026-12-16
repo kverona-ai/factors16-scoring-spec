@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/kverona-ai/factors16-scoring-spec/raw/main/spec/factors16-scoring-spec.schema.json",
+  "title": "Factors16 Open Psychometric Scoring Specification Schema",
+  "type": "object",
+  "required": ["schema", "release", "license", "reviewed", "operator", "modes", "formulas", "cross_language_numeric_contract", "test_vectors"],
+  "properties": {
+    "schema": { "type": "string", "pattern": "^factors16\\.scoring\\.spec\\.v[0-9]+$" },
+    "release": { "type": "string", "pattern": "^v[0-9]+$" },
+    "license": { "type": "string", "const": "MIT" },
+    "reviewed": { "type": "string", "format": "date" },
+    "operator": { "type": "string" },
+    "modes": {
+      "type": "object",
+      "required": ["quick48", "ipip163"],
+      "properties": {
+        "quick48": {
+          "type": "object",
+          "required": ["items_total", "items_per_factor", "duo_code_prefix", "validated", "normed"],
+          "properties": {
+            "items_total": { "type": "integer", "const": 48 },
+            "items_per_factor": { "type": "integer", "const": 3 },
+            "duo_code_prefix": { "type": "string", "const": "F16-Q48-V1-" },
+            "validated": { "type": "boolean" },
+            "normed": { "type": "boolean" }
+          }
+        },
+        "ipip163": {
+          "type": "object",
+          "required": ["items_total", "inventory_sha256", "duo_code_prefix", "scales"],
+          "properties": {
+            "items_total": { "type": "integer", "const": 163 },
+            "inventory_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+            "duo_code_prefix": { "type": "string", "const": "F16-R163-V1-" },
+            "scales": { "type": "array", "minItems": 16, "maxItems": 16 }
+          }
+        }
+      }
+    },
+    "test_vectors": {
+      "type": "object",
+      "required": ["quick48", "raw_var_boundaries_48", "ipip163_unequal_keying_all_1s", "converter_sem_vs_kelley", "malformed_input_rejections"]
+    }
+  }
+}

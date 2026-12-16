@@ -1,0 +1,576 @@
+{
+  "$schema": "./factors16-scoring-spec.schema.json",
+  "schema": "factors16.scoring.spec.v19",
+  "release": "v19",
+  "license": "MIT",
+  "reviewed": "2026-12-16",
+  "operator": "Nuvix Labs Limited (Hong Kong SAR)",
+  "website": "https://factors16.com",
+  "source_url": "https://factors16.com/16pf-questionnaire",
+  "converter_url": "https://factors16.com/psychometric-score-converter",
+  "research_test_url": "https://factors16.com/163-item-ipip-16pf-test",
+  "methodology_url": "https://factors16.com/about#methodology",
+  "non_affiliation_notice": "Independent educational software operated by Nuvix Labs Limited. Not affiliated with Pearson, IPAT, or commercial 16PF® publishers. Strictly for informal educational self-reflection; must not be used for hiring, screening, promotion, clinical diagnosis, or educational placement.",
+  "modes": {
+    "quick48": {
+      "id": "quick48",
+      "name": "Factors16 Short-Form v1.0",
+      "url": "https://factors16.com/",
+      "items_total": 48,
+      "items_per_factor": 3,
+      "keying": "2 forward (+), 1 reverse (-)",
+      "duo_code_prefix": "F16-Q48-V1-",
+      "validated": false,
+      "normed": false,
+      "discrete_means_per_factor": 13,
+      "languages": [
+        "en",
+        "es",
+        "it",
+        "de",
+        "fr",
+        "pt",
+        "ja"
+      ]
+    },
+    "ipip163": {
+      "id": "ipip163",
+      "name": "Goldberg Preliminary Public-Domain IPIP-16PF Research Mode",
+      "url": "https://factors16.com/163-item-ipip-16pf-test",
+      "source": "https://ipip.ori.org/new16PFKey.htm",
+      "canonical_inventory_file": "spec/ipip-163-canonical.json",
+      "items_total": 163,
+      "inventory_sha256": "b3bb55b23f1735715a1098682a1554de4d4e67d0027b211e16994aa1a768b565",
+      "duo_code_prefix": "F16-R163-V1-",
+      "normed": false,
+      "web_implementation_validated": false,
+      "historical_benchmark": {
+        "sample": "Eugene-Springfield Community Sample",
+        "N": 501,
+        "alpha_range": [
+          0.73,
+          0.86
+        ],
+        "mean_alpha": 0.796,
+        "caveat": "Historical reference sample statistics only; not individual reliability estimates or empirical population norms."
+      },
+      "scales": [
+        {
+          "code": "A",
+          "ipip": "Warmth",
+          "pos": 7,
+          "neg": 3,
+          "total": 10,
+          "ref_alpha": 0.8
+        },
+        {
+          "code": "B",
+          "ipip": "Intellect (self-report, not IQ)",
+          "pos": 8,
+          "neg": 5,
+          "total": 13,
+          "ref_alpha": 0.76
+        },
+        {
+          "code": "C",
+          "ipip": "Emotional Stability",
+          "pos": 5,
+          "neg": 5,
+          "total": 10,
+          "ref_alpha": 0.85
+        },
+        {
+          "code": "E",
+          "ipip": "Assertiveness",
+          "pos": 6,
+          "neg": 4,
+          "total": 10,
+          "ref_alpha": 0.81
+        },
+        {
+          "code": "F",
+          "ipip": "Gregariousness",
+          "pos": 6,
+          "neg": 4,
+          "total": 10,
+          "ref_alpha": 0.78
+        },
+        {
+          "code": "G",
+          "ipip": "Dutifulness",
+          "pos": 5,
+          "neg": 5,
+          "total": 10,
+          "ref_alpha": 0.84
+        },
+        {
+          "code": "H",
+          "ipip": "Friendliness",
+          "pos": 5,
+          "neg": 5,
+          "total": 10,
+          "ref_alpha": 0.8
+        },
+        {
+          "code": "I",
+          "ipip": "Sensitivity",
+          "pos": 6,
+          "neg": 4,
+          "total": 10,
+          "ref_alpha": 0.73
+        },
+        {
+          "code": "L",
+          "ipip": "Distrust",
+          "pos": 6,
+          "neg": 4,
+          "total": 10,
+          "ref_alpha": 0.8
+        },
+        {
+          "code": "M",
+          "ipip": "Imagination",
+          "pos": 7,
+          "neg": 3,
+          "total": 10,
+          "ref_alpha": 0.8
+        },
+        {
+          "code": "N",
+          "ipip": "Reserve",
+          "pos": 5,
+          "neg": 5,
+          "total": 10,
+          "ref_alpha": 0.86
+        },
+        {
+          "code": "O",
+          "ipip": "Anxiety",
+          "pos": 7,
+          "neg": 3,
+          "total": 10,
+          "ref_alpha": 0.8
+        },
+        {
+          "code": "Q1",
+          "ipip": "Complexity",
+          "pos": 5,
+          "neg": 5,
+          "total": 10,
+          "ref_alpha": 0.82
+        },
+        {
+          "code": "Q2",
+          "ipip": "Introversion",
+          "pos": 7,
+          "neg": 3,
+          "total": 10,
+          "ref_alpha": 0.73
+        },
+        {
+          "code": "Q3",
+          "ipip": "Orderliness",
+          "pos": 5,
+          "neg": 5,
+          "total": 10,
+          "ref_alpha": 0.81
+        },
+        {
+          "code": "Q4",
+          "ipip": "Emotionality",
+          "pos": 7,
+          "neg": 3,
+          "total": 10,
+          "ref_alpha": 0.76
+        }
+      ]
+    }
+  },
+  "formulas": {
+    "reverse_key": "6 - raw",
+    "continuous_primary": "C_f = 1 + 2.25 * (X_f - 1)",
+    "displayed_integer": "clip(floor(C_f + 0.5), 1, 10)",
+    "global_composites": {
+      "Extraversion": "avg(A, F, H, 11-N, 11-Q2)",
+      "Openness": "avg(B, I, M, Q1)",
+      "SelfControl": "avg(C, G, Q3, 11-M)",
+      "Independence": "avg(E, H, L, Q1, Q2)",
+      "Composure": "avg(C, 11-O, 11-Q4, 11-L)"
+    },
+    "response_agreement": "clip(floor(100 - 26 * avgPopSD + 0.5), 48, 99)",
+    "low_variance_notice_threshold": "rawPopVar < 0.25 (when answered >= 16; informational only, zero score penalty)",
+    "converter_observed_sem": "X +/- 1.96 * sigma * sqrt(1 - r)",
+    "converter_kelley_true_score": "T_hat = mu + r * (X - mu); SEE = sigma * sqrt(r * (1 - r)); CI_95 = T_hat +/- 1.96 * SEE (symmetric around T_hat)"
+  },
+  "cross_language_numeric_contract": {
+    "containers": "dense Array (TypeScript) / list (Python) only",
+    "integral_json_floats": "accepted identically (e.g. 3.0 -> 3)",
+    "return_precision": "full IEEE-754 floating-point precision in both SDKs; round at presentation only"
+  },
+  "test_vectors": {
+    "quick48": [
+      {
+        "label": "Minimum oriented",
+        "raw_triplet": [
+          1,
+          5,
+          1
+        ],
+        "reverse_flags": [
+          false,
+          true,
+          false
+        ],
+        "oriented": [
+          1,
+          1,
+          1
+        ],
+        "mean": 1,
+        "cont": 1,
+        "sten": 1,
+        "pop_sd": 0,
+        "raw_var": 3.5555555555555536,
+        "low_var": false,
+        "agreement": 99
+      },
+      {
+        "label": "Low-mid half-up boundary",
+        "raw_triplet": [
+          1,
+          4,
+          2
+        ],
+        "reverse_flags": [
+          false,
+          true,
+          false
+        ],
+        "oriented": [
+          1,
+          2,
+          2
+        ],
+        "mean": 1.6666666666666667,
+        "cont": 2.5,
+        "sten": 3,
+        "pop_sd": 0.4714045207910317,
+        "raw_var": 1.555555555555556,
+        "low_var": false,
+        "agreement": 88
+      },
+      {
+        "label": "Moderate low",
+        "raw_triplet": [
+          2,
+          4,
+          2
+        ],
+        "reverse_flags": [
+          false,
+          true,
+          false
+        ],
+        "oriented": [
+          2,
+          2,
+          2
+        ],
+        "mean": 2,
+        "cont": 3.25,
+        "sten": 3,
+        "pop_sd": 0,
+        "raw_var": 0.8888888888888885,
+        "low_var": false,
+        "agreement": 99
+      },
+      {
+        "label": "All neutral half-up",
+        "raw_triplet": [
+          3,
+          3,
+          3
+        ],
+        "reverse_flags": [
+          false,
+          true,
+          false
+        ],
+        "oriented": [
+          3,
+          3,
+          3
+        ],
+        "mean": 3,
+        "cont": 5.5,
+        "sten": 6,
+        "pop_sd": 0,
+        "raw_var": 0,
+        "low_var": true,
+        "agreement": 99
+      },
+      {
+        "label": "High-mid half-up boundary",
+        "raw_triplet": [
+          4,
+          2,
+          5
+        ],
+        "reverse_flags": [
+          false,
+          true,
+          false
+        ],
+        "oriented": [
+          4,
+          4,
+          5
+        ],
+        "mean": 4.333333333333333,
+        "cont": 8.5,
+        "sten": 9,
+        "pop_sd": 0.4714045207910317,
+        "raw_var": 1.555555555555556,
+        "low_var": false,
+        "agreement": 88
+      },
+      {
+        "label": "Maximum oriented",
+        "raw_triplet": [
+          5,
+          1,
+          5
+        ],
+        "reverse_flags": [
+          false,
+          true,
+          false
+        ],
+        "oriented": [
+          5,
+          5,
+          5
+        ],
+        "mean": 5,
+        "cont": 10,
+        "sten": 10,
+        "pop_sd": 0,
+        "raw_var": 3.5555555555555536,
+        "low_var": false,
+        "agreement": 99
+      },
+      {
+        "label": "Straight-line low",
+        "raw_triplet": [
+          1,
+          1,
+          1
+        ],
+        "reverse_flags": [
+          false,
+          true,
+          false
+        ],
+        "oriented": [
+          1,
+          5,
+          1
+        ],
+        "mean": 2.3333333333333335,
+        "cont": 4,
+        "sten": 4,
+        "pop_sd": 1.8856180831641267,
+        "raw_var": 0,
+        "low_var": true,
+        "agreement": 51
+      },
+      {
+        "label": "Straight-line high",
+        "raw_triplet": [
+          5,
+          5,
+          5
+        ],
+        "reverse_flags": [
+          false,
+          true,
+          false
+        ],
+        "oriented": [
+          5,
+          1,
+          5
+        ],
+        "mean": 3.6666666666666665,
+        "cont": 7,
+        "sten": 7,
+        "pop_sd": 1.8856180831641267,
+        "raw_var": 0,
+        "low_var": true,
+        "agreement": 51
+      }
+    ],
+    "raw_var_boundaries_48": [
+      {
+        "pattern": "28x3, 20x4",
+        "counts": {
+          "3": 28,
+          "4": 20
+        },
+        "raw_var": 0.24305555555555566,
+        "triggers_notice": true
+      },
+      {
+        "pattern": "24x3, 24x4",
+        "counts": {
+          "3": 24,
+          "4": 24
+        },
+        "raw_var": 0.25,
+        "triggers_notice": false
+      },
+      {
+        "pattern": "24x3, 23x4, 1x5",
+        "counts": {
+          "3": 24,
+          "4": 23,
+          "5": 1
+        },
+        "raw_var": 0.29123263888888906,
+        "triggers_notice": false
+      }
+    ],
+    "ipip163_unequal_keying_all_1s": [
+      {
+        "factor": "A",
+        "pos": 7,
+        "neg": 3,
+        "mean": 2.2,
+        "cont": 3.7,
+        "sten": 4,
+        "pop_sd": 1.8330302779823362
+      },
+      {
+        "factor": "B",
+        "pos": 8,
+        "neg": 5,
+        "mean": 2.5384615384615383,
+        "cont": 4.461538461538462,
+        "sten": 4,
+        "pop_sd": 1.9460170216420798
+      },
+      {
+        "factor": "C",
+        "pos": 5,
+        "neg": 5,
+        "mean": 3,
+        "cont": 5.5,
+        "sten": 6,
+        "pop_sd": 2
+      }
+    ],
+    "converter_sem_vs_kelley": [
+      {
+        "z": 1.25,
+        "r_xx": 0.8,
+        "t_obs": 62.5,
+        "sem_t": 4.472135954999579,
+        "obs_ci95_t": [
+          53.734613528200825,
+          71.26538647179918
+        ],
+        "kelley_t_hat": 60,
+        "see_t": 3.9999999999999996,
+        "kelley_ci95_t": [
+          52.160000000000004,
+          67.84
+        ],
+        "cont_sten": 8,
+        "kelley_sten_hat": 7.5,
+        "see_sten": 0.7999999999999999,
+        "kelley_ci95_sten_unclipped": [
+          5.932,
+          9.068
+        ],
+        "kelley_ci95_sten_clipped": [
+          5.932,
+          9.068
+        ]
+      },
+      {
+        "z": -2,
+        "r_xx": 0.7,
+        "t_obs": 30,
+        "sem_t": 5.477225575051662,
+        "obs_ci95_t": [
+          19.264637872898742,
+          40.735362127101254
+        ],
+        "kelley_t_hat": 36,
+        "see_t": 4.582575694955841,
+        "kelley_ci95_t": [
+          27.018151637886554,
+          44.981848362113446
+        ],
+        "cont_sten": 1.5,
+        "kelley_sten_hat": 2.7,
+        "see_sten": 0.9165151389911681,
+        "kelley_ci95_sten_unclipped": [
+          0.9036303275773108,
+          4.49636967242269
+        ],
+        "kelley_ci95_sten_clipped": [
+          1,
+          4.49636967242269
+        ]
+      }
+    ],
+    "malformed_input_rejections": [
+      {
+        "fn": "scoreFactor",
+        "case": "empty_container",
+        "expected": "reject"
+      },
+      {
+        "fn": "scoreFactor",
+        "case": "sparse_array",
+        "expected": "reject"
+      },
+      {
+        "fn": "scoreFactor",
+        "case": "non_list_tuple",
+        "expected": "reject"
+      },
+      {
+        "fn": "scoreFactor",
+        "case": "length_mismatch",
+        "expected": "reject"
+      },
+      {
+        "fn": "scoreFactor",
+        "case": "out_of_range_0_or_6",
+        "expected": "reject"
+      },
+      {
+        "fn": "scoreFactor",
+        "case": "fractional_float_3.5",
+        "expected": "reject"
+      },
+      {
+        "fn": "scoreFactor",
+        "case": "boolean_likert",
+        "expected": "reject"
+      },
+      {
+        "fn": "kelleyVsObserved",
+        "case": "non_finite_z",
+        "expected": "reject"
+      },
+      {
+        "fn": "kelleyVsObserved",
+        "case": "reliability_0_or_1",
+        "expected": "reject"
+      }
+    ]
+  }
+}

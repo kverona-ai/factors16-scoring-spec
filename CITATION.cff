@@ -1,0 +1,68 @@
+cff-version: 1.2.0
+message: "If you reference the Factors16 open scoring specification, test vectors, or TypeScript/Python psychometric SDK in research, coursework, or software, please cite it using the metadata below."
+title: "Factors16 Open Psychometric Scoring Specification & Cross-Language Reference SDK"
+version: "19.0.0"
+date-released: "2026-12-16"
+license: "MIT"
+type: software
+authors:
+  - name: "Nuvix Labs Limited"
+    city: "Hong Kong"
+    country: "HK"
+    website: "https://factors16.com"
+    email: "support@factors16.com"
+repository-code: "https://github.com/kverona-ai/factors16-scoring-spec"
+url: "https://factors16.com/16pf-questionnaire"
+keywords:
+  - psychometrics
+  - ipip-16pf
+  - 16pf
+  - sten-score
+  - kelley-regression
+  - standard-error-of-measurement
+  - classical-test-theory
+  - personality-assessment
+  - open-science
+  - typescript
+  - python
+references:
+  - type: book
+    authors:
+      - family-names: "Cattell"
+        given-names: "Raymond B."
+    title: "The Sixteen Personality Factor Questionnaire (16PF)"
+    year: 1949
+    publisher:
+      name: "Institute for Personality and Ability Testing"
+  - type: article
+    authors:
+      - family-names: "Goldberg"
+        given-names: "Lewis R."
+      - family-names: "Johnson"
+        given-names: "John A."
+      - family-names: "Eber"
+        given-names: "Herbert W."
+      - family-names: "Hogan"
+        given-names: "Robert"
+      - family-names: "Ashton"
+        given-names: "Michael C."
+      - family-names: "Cloninger"
+        given-names: "C. Robert"
+      - family-names: "Gough"
+        given-names: "Harrison G."
+    title: "The international personality item pool and the future of public-domain personality measures"
+    journal: "Journal of Research in Personality"
+    volume: 40
+    issue: 1
+    start: 84
+    end: 96
+    year: 2006
+    doi: "10.1016/j.jrp.2005.08.007"
+  - type: book
+    authors:
+      - family-names: "Kelley"
+        given-names: "Truman L."
+    title: "Interpretation of Educational Measurements"
+    year: 1927
+    publisher:
+      name: "World Book Company"

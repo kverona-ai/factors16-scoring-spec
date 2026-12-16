@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Embeddable Factors16 Psychometric Score Converter Demo</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f6f2ea;
+      color: #231e18;
+      max-width: 920px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+    }
+    h1 { font-size: 24px; color: #1f4a3c; margin-bottom: 8px; }
+    p { color: #574e45; font-size: 15px; }
+    iframe {
+      width: 100%;
+      height: 820px;
+      border: 1px solid #d5cbb8;
+      border-radius: 16px;
+      background: #fffdf9;
+    }
+    .attrib { font-size: 13px; margin-top: 10px; color: #6b6157; }
+    .attrib a { color: #1f4a3c; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <h1>Universal Psychometric Score Converter (Observed SEM vs. Kelley True-Score)</h1>
+  <p>Drop-in browser-local educational widget supporting Z-scores (−4 to +4), Sten, T-Score, Standard (100/15), Stanine, Scaled (10/3), NCE, and side-by-side 95% Observed CTT SEM vs. Kelley Regressed True-Score (SEE) intervals.</p>
+
+  <!-- Preset example: Z = +1.25, reliability r_xx = 0.80, side-by-side comparison -->
+  <iframe
+    src="https://factors16.com/psychometric-score-converter?z=1.25&r=0.80&ci=both#calc"
+    loading="lazy"
+    title="Factors16 Universal Psychometric Score Converter">
+  </iframe>
+
+  <p class="attrib">
+    Interactive converter powered by
+    <a href="https://factors16.com/psychometric-score-converter" rel="noopener">Factors16 Psychometric Studio</a>
+    · <a href="https://github.com/kverona-ai/factors16-scoring-spec" rel="noopener">MIT Scoring Specification &amp; SDK</a>
+  </p>
+</body>
+</html>

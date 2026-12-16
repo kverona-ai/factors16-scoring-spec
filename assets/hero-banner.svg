@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Factors16 Open Psychometric Scoring Spec v19 Banner">
+  <defs>
+    <linearGradient id="linenBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF7F1"/>
+      <stop offset="55%" stop-color="#F6F2EA"/>
+      <stop offset="100%" stop-color="#EFE9DC"/>
+    </linearGradient>
+    <linearGradient id="forestFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1F4A3C" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2E6B56" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="clayFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B85D3B" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#B85D3B" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Archival Linen Frame -->
+  <rect x="2" y="2" width="1196" height="356" rx="18" fill="url(#linenBg)" stroke="#D5CBB7" stroke-width="2"/>
+  <rect x="14" y="14" width="1172" height="332" rx="12" fill="none" stroke="#E4DCCB" stroke-width="1"/>
+
+  <!-- Subtle Drafting Grid -->
+  <g opacity="0.75">
+    <line x1="60" y1="26" x2="60" y2="334" stroke="#EBE4D6" stroke-width="0.7"/>
+    <line x1="100" y1="26" x2="100" y2="334" stroke="#EBE4D6" stroke-width="0.7"/>
+    <line x1="140" y1="26" x2="140" y2="334" stroke="#EBE4D6" stroke-width="0.7"/>
+    <line x1="180" y1="26" x2="180" y2="334" stroke="#EBE4D6" stroke-width="0.7"/>
+    <line x1="220" y1="26" x2="220" y2="334" stroke="#EBE4D6" stroke-width="0.7"/>
+    <line x1="260" y1="26" x2="260" y2="334" stroke="#EBE4D6" stroke-width="0.7"/>
+    <line x1="300" y1="26" x2="300" y2="334" stroke="#EBE4D6" stroke-width="0.7"/>
+    <line x1="340" y1="26" x2="340" y2="334" stroke="#EBE4D6" stroke-width="0.7"/>
+    <line x1="380" y1="26" x2="380" y2="334" stroke="#EBE4D6" stroke-width="0.7"/>
+    <line x1="420" y1="26" x2="420" y2="334" stroke="#EBE4D6" stroke-width="0.7"/>
+    <line x1="460" y1="26" x2="460" y2="334" stroke="#EBE4D6" stroke-width="0.7"/>
+    <line x1="500" y1="26" x2="500" y2="334" stroke="#EBE4D6" stroke-width="0.7"/>
+    <line x1="540" y1="26" x2="540" y2="334" stroke="#EBE4D6" stroke-width="0.7"/>
+    <line x1="580" y1="26" x2="580" y2="334" stroke="#EBE4D6" stroke-width="0.7"/>
+    <line x1="620" y1="26" x2="620" y2="334" stroke="#EBE4D6" stroke-width="0.7"/>
+    <line x1="660" y1="26" x2="660" y2="334" stroke="#EBE4D6" stroke-width="0.7"/>
+    <line x1="700" y1="26" x2="700" y2="334" stroke="#EBE4D6" stroke-width="0.7"/>
+    <line x1="26" y1="46" x2="730" y2="46" stroke="#EBE4D6" stroke-width="0.7"/>
+    <line x1="26" y1="86" x2="730" y2="86" stroke="#EBE4D6" stroke-width="0.7"/>
+    <line x1="26" y1="126" x2="730" y2="126" stroke="#EBE4D6" stroke-width="0.7"/>
+    <line x1="26" y1="166" x2="730" y2="166" stroke="#EBE4D6" stroke-width="0.7"/>
+    <line x1="26" y1="206" x2="730" y2="206" stroke="#EBE4D6" stroke-width="0.7"/>
+    <line x1="26" y1="246" x2="730" y2="246" stroke="#EBE4D6" stroke-width="0.7"/>
+    <line x1="26" y1="286" x2="730" y2="286" stroke="#EBE4D6" stroke-width="0.7"/>
+    <line x1="26" y1="326" x2="730" y2="326" stroke="#EBE4D6" stroke-width="0.7"/>
+  </g>
+
+  <!-- Swiss Registration Marks -->
+  <g stroke="#B8AD99" stroke-width="1.2">
+    <path d="M26 34 L26 26 L34 26 M1166 26 L1174 26 L1174 34 M26 326 L26 334 L34 334 M1166 334 L1174 334 L1174 326" fill="none"/>
+  </g>
+
+  <!-- Left Editorial Monograph -->
+  <g>
+    <rect x="52" y="42" width="368" height="26" rx="13" fill="#1F4A3C"/>
+    <circle cx="68" cy="55" r="4" fill="#D98B6B"/>
+    <text x="80" y="59" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.0" fill="#FAF7F1">FACTORS16 · OPEN SPEC v19 · MIT LICENSE</text>
+
+    <text x="52" y="128" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="700" letter-spacing="-1.0" fill="#231E18">Factors16</text>
+    <rect x="356" y="96" width="90" height="28" rx="6" fill="#F2E4DC" stroke="#D9A791" stroke-width="1.1"/>
+    <text x="401" y="114.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" fill="#B85D3B">16PF·SDK</text>
+
+    <text x="52" y="164" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-style="italic" fill="#1F4A3C">Open Psychometric Scoring Specification &amp; Parity Toolkit</text>
+
+    <line x1="52" y1="184" x2="148" y2="184" stroke="#B85D3B" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="156" y1="184" x2="670" y2="184" stroke="#DCD3C2" stroke-width="1"/>
+
+    <text x="52" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#3D362D">Bit-exact 16-factor linear scoring, canonical 163-item Goldberg IPIP-16PF</text>
+    <text x="52" y="237" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#3D362D">SHA-256 inventory, 6-scale normal converter &amp; Observed SEM vs. Kelley SEE.</text>
+
+    <g transform="translate(52, 266)">
+      <rect x="0" y="0" width="176" height="44" rx="8" fill="#FAF7F1" stroke="#D5CBB7" stroke-width="1.2"/>
+      <text x="14" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#7D7366">RUNTIMES</text>
+      <text x="14" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" fill="#1F4A3C">TS/ESM + Python</text>
+
+      <rect x="190" y="0" width="188" height="44" rx="8" fill="#FAF7F1" stroke="#D5CBB7" stroke-width="1.2"/>
+      <text x="204" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#7D7366">PARITY CONTRACT</text>
+      <text x="204" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" fill="#B85D3B">IEEE-754 Bit-Exact</text>
+
+      <rect x="392" y="0" width="226" height="44" rx="8" fill="#FAF7F1" stroke="#D5CBB7" stroke-width="1.2"/>
+      <text x="406" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#7D7366">163-ITEM SHA-256</text>
+      <text x="406" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#231E18">b3bb55b2…a768b565</text>
+    </g>
+  </g>
+
+  <line x1="748" y1="38" x2="748" y2="322" stroke="#DCD3C2" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- Right Instrument Plate: 16-Factor Compass + 5-Axis Radar -->
+  <g>
+    <circle cx="956.0" cy="178.0" r="144" fill="#FAF7F1" stroke="#E0D7C5" stroke-width="1"/>
+    <circle cx="956.0" cy="178.0" r="110.5" fill="none" stroke="#D5CBB7" stroke-width="0.9" stroke-dasharray="2 3"/>
+
+    <polygon points="956.0,163.0 970.3,173.4 964.8,190.1 947.2,190.1 941.7,173.4" fill="none" stroke="#E2DACB" stroke-width="0.85"/>
+    <polygon points="956.0,148.0 984.5,168.7 973.6,202.3 938.4,202.3 927.5,168.7" fill="none" stroke="#E2DACB" stroke-width="0.85"/>
+    <polygon points="956.0,133.0 998.8,164.1 982.5,214.4 929.5,214.4 913.2,164.1" fill="none" stroke="#E2DACB" stroke-width="0.85"/>
+    <polygon points="956.0,118.0 1013.1,159.5 991.3,226.5 920.7,226.5 898.9,159.5" fill="none" stroke="#E2DACB" stroke-width="0.85"/>
+    <polygon points="956.0,103.0 1027.3,154.8 1000.1,238.7 911.9,238.7 884.7,154.8" fill="none" stroke="#C9BEA9" stroke-width="1.2"/>
+    <line x1="956.0" y1="178.0" x2="956.0" y2="103.0" stroke="#D8CEBC" stroke-width="0.9"/>
+    <line x1="956.0" y1="178.0" x2="1027.3" y2="154.8" stroke="#D8CEBC" stroke-width="0.9"/>
+    <line x1="956.0" y1="178.0" x2="1000.1" y2="238.7" stroke="#D8CEBC" stroke-width="0.9"/>
+    <line x1="956.0" y1="178.0" x2="911.9" y2="238.7" stroke="#D8CEBC" stroke-width="0.9"/>
+    <line x1="956.0" y1="178.0" x2="884.7" y2="154.8" stroke="#D8CEBC" stroke-width="0.9"/>
+    <text x="956.0" y="86.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" font-weight="700" letter-spacing="0.5" fill="#7D7366">EXT</text>
+    <text x="1047.1" y="153.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" font-weight="700" letter-spacing="0.5" fill="#7D7366">OPEN</text>
+    <text x="1012.6" y="256.4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" font-weight="700" letter-spacing="0.5" fill="#7D7366">CTRL</text>
+    <text x="899.4" y="256.4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" font-weight="700" letter-spacing="0.5" fill="#7D7366">INDEP</text>
+    <text x="864.9" y="153.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" font-weight="700" letter-spacing="0.5" fill="#7D7366">COMP</text>
+    <line x1="956.0" y1="71.0" x2="956.0" y2="64.0" stroke="#1F4A3C" stroke-width="1.8"/>
+    <text x="956.0" y="52.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2" font-weight="700" fill="#1F4A3C">A</text>
+    <line x1="996.9" y1="79.1" x2="999.6" y2="72.7" stroke="#A89E8E" stroke-width="1.1"/>
+    <text x="1005.4" y="62.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2" font-weight="600" fill="#6B6257">B</text>
+    <line x1="1031.7" y1="102.3" x2="1036.6" y2="97.4" stroke="#1F4A3C" stroke-width="1.8"/>
+    <text x="1047.2" y="90.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2" font-weight="700" fill="#1F4A3C">C</text>
+    <line x1="1054.9" y1="137.1" x2="1061.3" y2="134.4" stroke="#A89E8E" stroke-width="1.1"/>
+    <text x="1075.2" y="132.1" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2" font-weight="600" fill="#6B6257">E</text>
+    <line x1="1063.0" y1="178.0" x2="1070.0" y2="178.0" stroke="#A89E8E" stroke-width="1.1"/>
+    <text x="1085.0" y="181.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2" font-weight="600" fill="#6B6257">F</text>
+    <line x1="1054.9" y1="218.9" x2="1061.3" y2="221.6" stroke="#A89E8E" stroke-width="1.1"/>
+    <text x="1075.2" y="230.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2" font-weight="600" fill="#6B6257">G</text>
+    <line x1="1031.7" y1="253.7" x2="1036.6" y2="258.6" stroke="#1F4A3C" stroke-width="1.8"/>
+    <text x="1047.2" y="272.7" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2" font-weight="700" fill="#1F4A3C">H</text>
+    <line x1="996.9" y1="276.9" x2="999.6" y2="283.3" stroke="#A89E8E" stroke-width="1.1"/>
+    <text x="1005.4" y="300.7" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2" font-weight="600" fill="#6B6257">I</text>
+    <line x1="956.0" y1="285.0" x2="956.0" y2="292.0" stroke="#A89E8E" stroke-width="1.1"/>
+    <text x="956.0" y="310.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2" font-weight="600" fill="#6B6257">L</text>
+    <line x1="915.1" y1="276.9" x2="912.4" y2="283.3" stroke="#1F4A3C" stroke-width="1.8"/>
+    <text x="906.6" y="300.7" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2" font-weight="700" fill="#1F4A3C">M</text>
+    <line x1="880.3" y1="253.7" x2="875.4" y2="258.6" stroke="#A89E8E" stroke-width="1.1"/>
+    <text x="864.8" y="272.7" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2" font-weight="600" fill="#6B6257">N</text>
+    <line x1="857.1" y1="218.9" x2="850.7" y2="221.6" stroke="#A89E8E" stroke-width="1.1"/>
+    <text x="836.8" y="230.9" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2" font-weight="600" fill="#6B6257">O</text>
+    <line x1="849.0" y1="178.0" x2="842.0" y2="178.0" stroke="#1F4A3C" stroke-width="1.8"/>
+    <text x="827.0" y="181.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2" font-weight="700" fill="#1F4A3C">Q1</text>
+    <line x1="857.1" y1="137.1" x2="850.7" y2="134.4" stroke="#A89E8E" stroke-width="1.1"/>
+    <text x="836.8" y="132.1" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2" font-weight="600" fill="#6B6257">Q2</text>
+    <line x1="880.3" y1="102.3" x2="875.4" y2="97.4" stroke="#A89E8E" stroke-width="1.1"/>
+    <text x="864.8" y="90.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2" font-weight="600" fill="#6B6257">Q3</text>
+    <line x1="915.1" y1="79.1" x2="912.4" y2="72.7" stroke="#A89E8E" stroke-width="1.1"/>
+    <text x="906.6" y="62.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2" font-weight="600" fill="#6B6257">Q4</text>
+
+    <polygon points="956.0,136.0 1000.2,163.6 994.4,230.8 932.6,210.2 896.8,158.8" fill="url(#clayFill)" stroke="#B85D3B" stroke-width="2" stroke-dasharray="5 3"/>
+    <circle cx="956.0" cy="136.0" r="3.2" fill="#B85D3B" stroke="#FAF7F1" stroke-width="1.5"/>
+    <circle cx="1000.2" cy="163.6" r="3.2" fill="#B85D3B" stroke="#FAF7F1" stroke-width="1.5"/>
+    <circle cx="994.4" cy="230.8" r="3.2" fill="#B85D3B" stroke="#FAF7F1" stroke-width="1.5"/>
+    <circle cx="932.6" cy="210.2" r="3.2" fill="#B85D3B" stroke="#FAF7F1" stroke-width="1.5"/>
+    <circle cx="896.8" cy="158.8" r="3.2" fill="#B85D3B" stroke="#FAF7F1" stroke-width="1.5"/>
+
+    <polygon points="956.0,119.5 1019.5,157.4 986.0,219.3 920.3,227.1 903.9,161.1" fill="url(#forestFill)" stroke="#1F4A3C" stroke-width="2.4"/>
+    <circle cx="956.0" cy="119.5" r="4.0" fill="#1F4A3C" stroke="#FAF7F1" stroke-width="1.8"/>
+    <circle cx="1019.5" cy="157.4" r="4.0" fill="#1F4A3C" stroke="#FAF7F1" stroke-width="1.8"/>
+    <circle cx="986.0" cy="219.3" r="4.0" fill="#1F4A3C" stroke="#FAF7F1" stroke-width="1.8"/>
+    <circle cx="920.3" cy="227.1" r="4.0" fill="#1F4A3C" stroke="#FAF7F1" stroke-width="1.8"/>
+    <circle cx="903.9" cy="161.1" r="4.0" fill="#1F4A3C" stroke="#FAF7F1" stroke-width="1.8"/>
+
+    <circle cx="956.0" cy="178.0" r="2.8" fill="#231E18"/>
+
+    <rect x="780" y="324" width="352" height="18" rx="4" fill="#F2ECE0"/>
+    <circle cx="798" cy="333" r="4" fill="#1F4A3C"/>
+    <text x="808" y="336.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" fill="#1F4A3C">F16-R163-V1</text>
+    <circle cx="902" cy="333" r="4" fill="#B85D3B"/>
+    <text x="912" y="336.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" fill="#B85D3B">DUO OVERLAY</text>
+    <text x="1122" y="336.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#7D7366">FIG. 01 · 5-AXIS</text>
+  </g>
+</svg>

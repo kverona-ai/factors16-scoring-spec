@@ -1,0 +1,51 @@
+name: Cross-Language Psychometric Parity CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  typescript-parity:
+    name: TypeScript / Node.js Parity & SHA-256
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Verify Canonical 163-Item Inventory SHA-256
+        run: node -e "const fs=require('fs'),c=require('crypto');const h=c.createHash('sha256').update(fs.readFileSync('spec/ipip-163-canonical.json')).digest('hex');const spec=JSON.parse(fs.readFileSync('spec/factors16-scoring-spec.v19.json','utf8'));if(h!==spec.modes.ipip163.inventory_sha256){console.error('SHA mismatch:',h);process.exit(1);}console.log('SHA-256 OK:',h);"
+      - name: Run TypeScript / ESM Test Suite
+        run: node --test sdk/ts/test/parity.test.mjs
+
+  python-parity:
+    name: Python 3.12 Parity & Bit-Exact Cross-Check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run Python Unit & Vector Test Suite
+        run: python3 -m unittest discover -s sdk/python/tests -v
+
+  cross-runtime-bit-parity:
+    name: TS vs. Python IEEE-754 Bit-Exact Output Check
+    needs: [typescript-parity, python-parity]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compare JSON Outputs Across TypeScript & Python
+        run: |
+          node sdk/ts/test/emit-snapshot.mjs > ts_snapshot.json
+          python3 sdk/python/tests/emit_snapshot.py > py_snapshot.json
+          diff -u ts_snapshot.json py_snapshot.json
+          echo "BIT-EXACT IEEE-754 CROSS-LANGUAGE PARITY VERIFIED!"
