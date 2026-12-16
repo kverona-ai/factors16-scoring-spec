@@ -1,0 +1,52 @@
+{
+  "title": "Factors16 Open Psychometric Scoring Specification & Cross-Language Parity SDK (IPIP-16PF, Observed CTT SEM & Kelley True-Score Regression)",
+  "upload_type": "software",
+  "description": "Open MIT-licensed 16-factor psychometric scoring specification (v19), canonical 163-item public-domain Goldberg preliminary IPIP-16PF inventory (SHA-256: b3bb55b23f1735715a1098682a1554de4d4e67d0027b211e16994aa1a768b565), zero-dependency TypeScript/ESM and Python 3.10+ reference SDKs verified to 64-bit IEEE-754 parity, 6-scale normal score converter (Z, Sten, T, Standard 100/15, Stanine, Scaled 10/3, NCE), and side-by-side 95% Observed Classical Test Theory SEM vs. Kelley (1927) Regressed True-Score (SEE) toolkit powering https://factors16.com. Independent educational software by Nuvix Labs Limited; not affiliated with Pearson, IPAT, or commercial 16PF publishers.",
+  "creators": [
+    {
+      "name": "Nuvix Labs Limited",
+      "affiliation": "Nuvix Labs Limited (Hong Kong SAR)"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "psychometrics",
+    "IPIP-16PF",
+    "16PF",
+    "Sten score",
+    "Classical Test Theory",
+    "Standard Error of Measurement",
+    "Kelley true-score regression",
+    "personality assessment",
+    "open science",
+    "TypeScript",
+    "Python"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://factors16.com/16pf-questionnaire",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-technicalnote",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://factors16.com/psychometric-score-converter",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://factors16.com/163-item-ipip-16pf-test",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1016/j.jrp.2005.08.007",
+      "relation": "cites",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    }
+  ]
+}
