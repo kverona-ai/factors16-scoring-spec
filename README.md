@@ -295,15 +295,15 @@ Educators, course sites, and statistics guides can embed the interactive convert
 </details>
 
 <details>
-<summary><strong>4. Five-Phase Open Validation Roadmap</strong></summary>
+<summary><strong>4. Five-Phase Open Validation Program (Aligned with factors16.com/about#validation-roadmap)</strong></summary>
 
-Factors16 does **not** currently claim empirical norming or psychometric validation for its web implementations. Future empirical validation will follow five transparent, version-pinned stages:
+Factors16 does **not** currently claim empirical norming or psychometric validation for its web implementations. Future empirical validation follows the exact five-phase protocol published on [factors16.com/about#validation-roadmap](https://factors16.com/about#validation-roadmap) (opt-in informed consent only — private browser `localStorage` answers are never silently collected):
 
-1. **Stage 1 — Open Spec & Deterministic Parity (`v19`, Complete):** Published MIT spec, 163-item SHA-256 inventory, and bit-exact TS/Python test suites.
-2. **Stage 2 — Opt-In Anonymous Pilot Calibration (`N ≥ 300`):** Voluntary anonymous item-response collection with explicit consent for internal consistency ($\alpha, \omega$) auditing.
-3. **Stage 3 — Cross-Mode Convergence Study:** Paired 48-item vs. 163-item counterbalanced administration to quantify empirical attenuation and inter-mode correlations.
-4. **Stage 4 — Exploratory & Confirmatory Structure Audit:** Factor-loading transparency, measurement invariance checks across languages (`EN/ES/JA/DE/FR/IT/PT`), and item-level diagnostics.
-5. **Stage 5 — Open Technical Report & Preregistered Norms:** Public release of aggregate summary statistics and reproducible scripts in this repository.
+1. **Phase 1 · Reliability (`Planned`):** Internal consistency ($\alpha$, McDonald's $\omega$ with 95% CIs), item-total correlations, and 4-week test-retest stability across both 48-item and 163-item web implementations.
+2. **Phase 2 · Construct Validity (`Planned`):** Exploratory/confirmatory factor structure of the 16 primary scales and 5 custom composites, plus convergent/discriminant validity against established Big Five (IPIP-NEO / BFI-2) scales.
+3. **Phase 3 · Cross-Language Equivalence (`Planned`):** Multi-group measurement invariance (configural, metric, scalar) and Differential Item Functioning (DIF) across all 7 localized interfaces (`EN, ES, IT, DE, FR, PT, JA`).
+4. **Phase 4 · Reference Norming (`Planned`):** Openly versioned reference-population norm tables ($\mu$, $\sigma$, empirical percentiles) with full demographic and sampling-limitation disclosures.
+5. **Phase 5 · Independent Replication (`Open for external reviewers`):** External audit of scoring code, canonical item keys, and anonymized validation datasets by qualified independent psychometricians.
 
 </details>
 
