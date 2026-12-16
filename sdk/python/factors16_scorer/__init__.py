@@ -83,7 +83,14 @@ def score_factor(raw: list[int | float], reverse_flags: list[bool]) -> dict[str,
     mean = sum(oriented) / len(oriented)
     cont = 1.0 + 2.25 * (mean - 1.0)
     sten_style = max(1, min(10, round_half_up(cont)))
-    pop_sd = math.sqrt(sum((x - mean) ** 2 for x in oriented) / len(oriented))
+    # Explicit left-to-right IEEE-754 accumulation guarantees bit-exact parity
+    # with JavaScript/TypeScript across Python 3.10–3.13+ (Python 3.12+ changed
+    # built-in sum() on floats to Neumaier compensated summation).
+    sq_sum = 0.0
+    for x in oriented:
+        d = x - mean
+        sq_sum += d * d
+    pop_sd = math.sqrt(sq_sum / len(oriented))
     return {
         "mean": mean,
         "cont": cont,
@@ -104,7 +111,11 @@ def check_low_variance(raw_answered: list[int | float]) -> dict[str, Any]:
 
     vals = [_assert_likert_int(v, i) for i, v in enumerate(raw_answered)]
     raw_mean = sum(vals) / len(vals)
-    raw_var = sum((x - raw_mean) ** 2 for x in vals) / len(vals)
+    sq_sum = 0.0
+    for x in vals:
+        d = x - raw_mean
+        sq_sum += d * d
+    raw_var = sq_sum / len(vals)
     low_variance = len(vals) >= 16 and raw_var < 0.25
     return {
         "count": len(vals),
@@ -131,7 +142,10 @@ def compute_response_agreement(within_factor_pop_sds: list[float]) -> dict[str, 
     if len(sds) < 8:
         return None
 
-    avg_pop_sd = sum(sds) / len(sds)
+    sd_sum = 0.0
+    for s in sds:
+        sd_sum += s
+    avg_pop_sd = sd_sum / len(sds)
     agreement = max(48, min(99, round_half_up(100.0 - 26.0 * avg_pop_sd)))
     return {"avg_pop_sd": avg_pop_sd, "agreement": agreement}
 
