@@ -135,7 +135,7 @@ const ci = kelleyVsObservedT(1.25, 0.80);
 
 // 3. Convert Z across all 6 standardized psychometric scales
 const s = convertPsychometricScore(1.25);
-// => { sten: 8, tScore: 62.5, standard100_15: 118.75, stanine: 8, nce: 76.325 }
+// => { sten: 8, tScore: 62.5, standard100_15: 118.75, stanine: 8, scaled10_3: 13.75, nce: 76.325 }
 
 // 4. Mode-tagged Duo profile codec
 encodeDuoCode([7,8,6,5,4,9,7,6,5,4,6,5,8,7,9,4], "ipip163");
@@ -165,7 +165,7 @@ ci = kelley_vs_observed_t(1.25, 0.80)
 
 # 3. Convert Z across all 6 standardized psychometric scales
 s = convert_psychometric_score(1.25)
-# => {'sten': 8, 't_score': 62.5, 'standard_100_15': 118.75, 'stanine': 8, 'nce': 76.325}
+# => {'sten': 8, 't_score': 62.5, 'standard_100_15': 118.75, 'stanine': 8, 'scaled_10_3': 13.75, 'nce': 76.325}
 
 # 4. Mode-tagged Duo profile codec
 encode_duo_code([7,8,6,5,4,9,7,6,5,4,6,5,8,7,9,4], "ipip163")
