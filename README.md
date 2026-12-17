@@ -8,11 +8,14 @@
   <a href="./spec/factors16-scoring-spec.v19.json">
     <img src="https://img.shields.io/badge/psychometrics-16%20factors%20%2B%205%20globals-1F4A3C?style=flat-square" alt="16 Factors + 5 Globals" />
   </a>
+  <a href="https://pypi.org/project/factors16-scorer/">
+    <img src="https://img.shields.io/pypi/v/factors16-scorer?label=PyPI&color=1F4A3C&style=flat-square" alt="PyPI factors16-scorer" />
+  </a>
   <a href="https://doi.org/10.5281/zenodo.25292760">
     <img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25292760-1F4A3C?style=flat-square" alt="Zenodo DOI 10.5281/zenodo.25292760" />
   </a>
-  <a href="https://github.com/kverona-ai/factors16-scoring-spec/releases/tag/v19.0.2">
-    <img src="https://img.shields.io/badge/spec-v19.0.2-231E18?style=flat-square" alt="Spec v19.0.2" />
+  <a href="https://github.com/kverona-ai/factors16-scoring-spec/releases/tag/v19.0.3">
+    <img src="https://img.shields.io/badge/spec-v19.0.3-231E18?style=flat-square" alt="Spec v19.0.3" />
   </a>
   <a href="./LICENSE">
     <img src="https://img.shields.io/badge/license-MIT-B85D3B?style=flat-square" alt="MIT License" />
@@ -98,12 +101,16 @@ Because **a 48-item short form (`13` discrete mean levels per factor) and a 163-
 
 ## ✦ 30-Second Quickstart
 
-Zero `npm install`. Zero `pip` dependencies. Drop either module straight into Node 20+, Deno, Bun, browsers, or Python 3.10+.
+Install the zero-dependency Python package from [PyPI](https://pypi.org/project/factors16-scorer/) (`pip install factors16-scorer`), or drop the zero-dependency ESM module straight into Node 20+, Deno, Bun, or browsers.
+
+```bash
+pip install factors16-scorer
+```
 
 <table>
 <tr>
 <th align="left">TypeScript / ESM (<code>sdk/ts/src/index.mjs</code>)</th>
-<th align="left">Python 3.10+ (<code>sdk/python/factors16_scorer</code>)</th>
+<th align="left">Python 3.10+ (<code>pip install factors16-scorer</code>)</th>
 </tr>
 <tr>
 <td valign="top">
@@ -346,21 +353,21 @@ GitHub renders a native **"Cite this repository"** button from [`CITATION.cff`](
 <summary><strong>APA 7th & BibTeX (Version-Pinned v19 Snapshot)</strong></summary>
 
 **APA 7th:**
-> Nuvix Labs Limited. (2026, December 16). *Factors16 Open Psychometric Scoring Specification & Cross-Language Parity SDK* (Version 19.0.2; 163-item IPIP-16PF SHA-256: `b3bb55b23f1735715a1098682a1554de4d4e67d0027b211e16994aa1a768b565`). Zenodo. https://doi.org/10.5281/zenodo.25292760
+> Nuvix Labs Limited. (2026, December 17). *Factors16 Open Psychometric Scoring Specification & Cross-Language Parity SDK* (Version 19.0.3; 163-item IPIP-16PF SHA-256: `b3bb55b23f1735715a1098682a1554de4d4e67d0027b211e16994aa1a768b565`). Zenodo. https://doi.org/10.5281/zenodo.25292760
 
 **BibTeX:**
 ```bibtex
 @software{nuvix2026factors16spec,
   author       = {{Nuvix Labs Limited}},
   title        = {{Factors16 Open Psychometric Scoring Specification \& Cross-Language Parity SDK}},
-  version      = {19.0.2},
+  version      = {19.0.3},
   year         = {2026},
   month        = dec,
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25292760},
   license      = {MIT},
   url          = {https://doi.org/10.5281/zenodo.25292760},
-  note         = {GitHub release v19.0.2 https://github.com/kverona-ai/factors16-scoring-spec/releases/tag/v19.0.2; canonical web manual https://factors16.com/16pf-questionnaire; 163-item SHA-256 b3bb55b23f1735715a1098682a1554de4d4e67d0027b211e16994aa1a768b565}
+  note         = {GitHub release v19.0.3 https://github.com/kverona-ai/factors16-scoring-spec/releases/tag/v19.0.3; PyPI https://pypi.org/project/factors16-scorer/; canonical web manual https://factors16.com/16pf-questionnaire; 163-item SHA-256 b3bb55b23f1735715a1098682a1554de4d4e67d0027b211e16994aa1a768b565}
 }
 ```
 

@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you reference the Factors16 open scoring specification, test vectors, or TypeScript/Python psychometric SDK in research, coursework, or software, please cite it using the metadata below."
 title: "Factors16 Open Psychometric Scoring Specification & Cross-Language Parity SDK"
-version: "19.0.2"
+version: "19.0.3"
 doi: "10.5281/zenodo.25292760"
-date-released: "2026-12-16"
+date-released: "2026-12-17"
 license: "MIT"
 type: software
 authors:
