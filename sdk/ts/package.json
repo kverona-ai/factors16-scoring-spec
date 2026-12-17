@@ -1,8 +1,9 @@
 {
-  "name": "@kverona-ai/factors16-scorer",
-  "version": "19.0.2",
+  "name": "factors16-scorer",
+  "version": "19.0.3",
   "description": "Zero-dependency MIT 16-factor (IPIP-16PF) psychometric scoring engine, Duo profile codec, 6-scale normal converter, and Observed CTT SEM vs. Kelley True-Score Regression toolkit for factors16.com.",
   "type": "module",
+  "sideEffects": false,
   "main": "./src/index.mjs",
   "types": "./src/index.d.ts",
   "exports": {
@@ -13,8 +14,13 @@
   },
   "files": [
     "src/index.mjs",
-    "src/index.d.ts"
+    "src/index.d.ts",
+    "README.md",
+    "LICENSE"
   ],
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "test": "node --test test/parity.test.mjs",
     "snapshot": "node test/emit-snapshot.mjs"

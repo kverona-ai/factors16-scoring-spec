@@ -14,6 +14,8 @@ import math
 import re
 from typing import Any
 
+__version__ = "19.0.3"
+
 FACTOR_CODES: tuple[str, ...] = (
     "A", "B", "C", "E", "F", "G", "H", "I",
     "L", "M", "N", "O", "Q1", "Q2", "Q3", "Q4",
@@ -380,6 +382,7 @@ def kelley_vs_observed_t(z: float, r: float) -> dict[str, Any]:
 kelley_vs_observed = kelley_vs_observed_t
 
 __all__ = [
+    "__version__",
     "FACTOR_CODES",
     "GLOBAL_NAMES",
     "round_half_up",

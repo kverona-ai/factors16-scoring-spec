@@ -91,6 +91,7 @@ export interface KelleyVsObservedResult {
   kelleySten95Clipped: [number, number];
 }
 
+export declare const VERSION: string;
 export declare const FACTOR_CODES: readonly FactorCode[];
 export declare const GLOBAL_NAMES: readonly GlobalCompositeName[];
 

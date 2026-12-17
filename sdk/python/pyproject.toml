@@ -1,13 +1,14 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "factors16-scorer"
-version = "19.0.2"
+version = "19.0.3"
 description = "Zero-dependency MIT 16-factor (IPIP-16PF) psychometric scoring engine, Duo profile codec, 6-scale normal converter, and Observed CTT SEM vs. Kelley True-Score Regression toolkit for factors16.com."
-readme = "../../README.md"
-license = { text = "MIT" }
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 authors = [
   { name = "Nuvix Labs Limited", email = "support@factors16.com" }
@@ -20,14 +21,14 @@ keywords = [
   "classical-test-theory",
   "kelley-regression",
   "sem",
-  "factors16"
+  "factors16",
+  "open-science"
 ]
 classifiers = [
   "Development Status :: 5 - Production/Stable",
   "Intended Audience :: Education",
   "Intended Audience :: Science/Research",
   "Intended Audience :: Developers",
-  "License :: OSI Approved :: MIT License",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",
@@ -39,11 +40,16 @@ classifiers = [
 
 [project.urls]
 Homepage = "https://factors16.com/16pf-questionnaire"
-Converter = "https://factors16.com/psychometric-score-converter"
-ResearchTest = "https://factors16.com/163-item-ipip-16pf-test"
+Documentation = "https://github.com/kverona-ai/factors16-scoring-spec#readme"
 Repository = "https://github.com/kverona-ai/factors16-scoring-spec"
 Issues = "https://github.com/kverona-ai/factors16-scoring-spec/issues"
+"Live Converter" = "https://factors16.com/psychometric-score-converter"
+"163-Item Research Test" = "https://factors16.com/163-item-ipip-16pf-test"
+"Zenodo DOI" = "https://doi.org/10.5281/zenodo.25292760"
 
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["factors16_scorer*"]
+
+[tool.setuptools.package-data]
+factors16_scorer = ["py.typed"]

@@ -1,0 +1,94 @@
+name: Publish SDK Packages (PyPI & npm)
+
+on:
+  workflow_dispatch:
+    inputs:
+      publish_pypi:
+        description: "Publish factors16-scorer to PyPI via Trusted Publishing (OIDC)"
+        required: false
+        type: boolean
+        default: true
+      publish_npm:
+        description: "Publish factors16-scorer to npm (OIDC Trusted Publisher or NPM_TOKEN)"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Verify Parity & Build Artifacts
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run TS & Python Parity Tests + IEEE-754 Snapshot Diff
+        run: |
+          node --test sdk/ts/test/parity.test.mjs
+          python3 -m unittest discover -s sdk/python/tests -v
+          node sdk/ts/test/emit-snapshot.mjs > ts_snapshot.json
+          python3 sdk/python/tests/emit_snapshot.py > py_snapshot.json
+          diff -u ts_snapshot.json py_snapshot.json
+      - name: Build Python sdist & wheel
+        run: |
+          python3 -m pip install --upgrade build twine
+          python3 -m build sdk/python
+          python3 -m twine check sdk/python/dist/*
+      - name: Dry-Run npm Package
+        working-directory: sdk/ts
+        run: npm pack --dry-run
+      - name: Upload Python Dist Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: python-dist
+          path: sdk/python/dist/
+
+  publish-pypi:
+    name: Publish factors16-scorer to PyPI
+    needs: verify
+    if: ${{ inputs.publish_pypi }}
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - name: Download Python Dist Artifacts
+        uses: actions/download-artifact@v4
+        with:
+          name: python-dist
+          path: dist/
+      - name: Publish to PyPI (OIDC Trusted Publishing)
+        uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          packages-dir: dist/
+
+  publish-npm:
+    name: Publish factors16-scorer to npm
+    needs: verify
+    if: ${{ inputs.publish_npm }}
+    runs-on: ubuntu-latest
+    environment: npm
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          registry-url: "https://registry.npmjs.org"
+      - name: Publish to npm with Provenance
+        working-directory: sdk/ts
+        run: npm publish --provenance --access public
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}

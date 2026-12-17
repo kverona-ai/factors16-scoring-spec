@@ -8,3 +8,4 @@ build/
 .DS_Store
 ts_snapshot.json
 py_snapshot.json
+*.tgz

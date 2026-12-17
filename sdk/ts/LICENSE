@@ -1,0 +1,31 @@
+MIT License
+
+Copyright (c) 2026 Nuvix Labs Limited (Factors16 · https://factors16.com)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Public-Domain Item Pool Notice:
+The 163 verbatim items in `spec/ipip-163-canonical.json` originate from Lewis R.
+Goldberg's public-domain International Personality Item Pool (IPIP) preliminary
+16PF scales (https://ipip.ori.org/new16PFKey.htm), which are in the public domain.
+`16PF®` is a registered trademark of its respective commercial publisher
+(Pearson / IPAT). Nuvix Labs Limited and Factors16 are independent and not
+affiliated with commercial 16PF® publishers.
